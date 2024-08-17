@@ -21,7 +21,7 @@ class DummyNode(Node):
         self.mouse_sub = self.create_subscription(Point, '/mouse_position', self.mouse_callback, 10)
         
         self.pizza_client = self.create_client(GivePosition, 'spawn_pizza')
-        self.eaten_client = self.create_client()
+        self.eaten_client = self.create_client(Empty, 'turtle1/eat')
 
         self.create_timer(1, self.timer_callback)
 
