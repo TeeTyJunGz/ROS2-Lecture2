@@ -1,0 +1,6 @@
+Invoking command in '/home/teety/ros2_ws/build/lecture2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/teety/ros2_ws/src/lecture2 -DCMAKE_INSTALL_PREFIX=/home/teety/ros2_ws/install/lecture2
+Invoked command in '/home/teety/ros2_ws/build/lecture2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/teety/ros2_ws/src/lecture2 -DCMAKE_INSTALL_PREFIX=/home/teety/ros2_ws/install/lecture2
+Invoking command in '/home/teety/ros2_ws/build/lecture2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/teety/ros2_ws/build/lecture2 -- -j8 -l8
+Invoked command in '/home/teety/ros2_ws/build/lecture2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/teety/ros2_ws/build/lecture2 -- -j8 -l8
+Invoking command in '/home/teety/ros2_ws/build/lecture2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/teety/ros2_ws/build/lecture2
+Invoked command in '/home/teety/ros2_ws/build/lecture2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/teety/ros2_ws/build/lecture2

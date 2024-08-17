@@ -1,0 +1,44 @@
+[0.747s] Invoking command in '/home/teety/ros2_ws/build/lecture2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/teety/ros2_ws/install/launch_testing_examples:/home/teety/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/teety/ros2_ws/install/examples_rclpy_minimal_service:/home/teety/ros2_ws/install/examples_rclpy_minimal_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_client:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_server:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_client:/home/teety/ros2_ws/install/examples_rclpy_guard_conditions:/home/teety/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --build /home/teety/ros2_ws/build/lecture2 -- -j8 -l8
+[0.808s] [35m[1mConsolidate compiler generated dependencies of target cpp_node_test[0m
+[0.830s] [100%] Built target cpp_node_test
+[0.841s] [100%] Built target ament_cmake_python_copy_lecture2
+[1.341s] running egg_info
+[1.343s] writing lecture2.egg-info/PKG-INFO
+[1.343s] writing dependency_links to lecture2.egg-info/dependency_links.txt
+[1.343s] writing top-level names to lecture2.egg-info/top_level.txt
+[1.347s] reading manifest file 'lecture2.egg-info/SOURCES.txt'
+[1.348s] writing manifest file 'lecture2.egg-info/SOURCES.txt'
+[1.412s] [100%] Built target ament_cmake_python_build_lecture2_egg
+[1.432s] Invoked command in '/home/teety/ros2_ws/build/lecture2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/teety/ros2_ws/install/launch_testing_examples:/home/teety/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/teety/ros2_ws/install/examples_rclpy_minimal_service:/home/teety/ros2_ws/install/examples_rclpy_minimal_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_client:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_server:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_client:/home/teety/ros2_ws/install/examples_rclpy_guard_conditions:/home/teety/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --build /home/teety/ros2_ws/build/lecture2 -- -j8 -l8
+[1.480s] Invoking command in '/home/teety/ros2_ws/build/lecture2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/teety/ros2_ws/install/launch_testing_examples:/home/teety/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/teety/ros2_ws/install/examples_rclpy_minimal_service:/home/teety/ros2_ws/install/examples_rclpy_minimal_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_client:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_server:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_client:/home/teety/ros2_ws/install/examples_rclpy_guard_conditions:/home/teety/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --install /home/teety/ros2_ws/build/lecture2
+[1.491s] -- Install configuration: ""
+[1.491s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/environment/pythonpath.sh
+[1.491s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/environment/pythonpath.dsv
+[1.492s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2-0.0.0-py3.10.egg-info
+[1.492s] -- Installing: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2-0.0.0-py3.10.egg-info/top_level.txt
+[1.492s] -- Installing: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.492s] -- Installing: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2-0.0.0-py3.10.egg-info/PKG-INFO
+[1.492s] -- Installing: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.492s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2
+[1.492s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2/__init__.py
+[1.493s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2/dummy_module.py
+[1.556s] Listing '/home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2'...
+[1.565s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/lib/lecture2/dummy_script.py
+[1.565s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/lib/lecture2/cpp_node_test
+[1.565s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/ament_index/resource_index/package_run_dependencies/lecture2
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/ament_index/resource_index/parent_prefix_path/lecture2
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/environment/ament_prefix_path.sh
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/environment/ament_prefix_path.dsv
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/environment/path.sh
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/environment/path.dsv
+[1.566s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/local_setup.bash
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/local_setup.sh
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/local_setup.zsh
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/local_setup.dsv
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/package.dsv
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/ament_index/resource_index/packages/lecture2
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/cmake/lecture2Config.cmake
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/cmake/lecture2Config-version.cmake
+[1.567s] -- Up-to-date: /home/teety/ros2_ws/install/lecture2/share/lecture2/package.xml
+[1.570s] Invoked command in '/home/teety/ros2_ws/build/lecture2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/teety/ros2_ws/install/launch_testing_examples:/home/teety/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/teety/ros2_ws/install/examples_rclpy_minimal_service:/home/teety/ros2_ws/install/examples_rclpy_minimal_publisher:/home/teety/ros2_ws/install/examples_rclpy_minimal_client:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_server:/home/teety/ros2_ws/install/examples_rclpy_minimal_action_client:/home/teety/ros2_ws/install/examples_rclpy_guard_conditions:/home/teety/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --install /home/teety/ros2_ws/build/lecture2

@@ -1,0 +1,4 @@
+/home/teety/ros2_ws/build/turtlesim_plus_interfaces/rosidl_adapter/turtlesim_plus_interfaces:msg/ScannerData.idl
+/home/teety/ros2_ws/build/turtlesim_plus_interfaces/rosidl_adapter/turtlesim_plus_interfaces:msg/ScannerDataArray.idl
+/home/teety/ros2_ws/build/turtlesim_plus_interfaces/rosidl_adapter/turtlesim_plus_interfaces:srv/GivePosition.idl
+/home/teety/ros2_ws/build/turtlesim_plus_interfaces/rosidl_adapter/turtlesim_plus_interfaces:action/GetData.idl

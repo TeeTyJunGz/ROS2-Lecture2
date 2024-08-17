@@ -1,0 +1,11 @@
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/uninstall.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/turtlesim_plus_uninstall.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/ament_cmake_python_copy_turtlesim_plus.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/ament_cmake_python_build_turtlesim_plus_egg.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/test.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/edit_cache.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/rebuild_cache.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/list_install_components.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/install.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/install/local.dir
+/home/teety/ros2_ws/build/turtlesim_plus/CMakeFiles/install/strip.dir

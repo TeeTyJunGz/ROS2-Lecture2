@@ -1,0 +1,125 @@
+[0.125s] Invoking command in '/home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/teety/ros2_ws/src/examples/rclcpp/topics/minimal_subscriber -DCMAKE_INSTALL_PREFIX=/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber
+[0.369s] -- The C compiler identification is GNU 11.4.0
+[0.655s] -- The CXX compiler identification is GNU 11.4.0
+[0.675s] -- Detecting C compiler ABI info
+[0.957s] -- Detecting C compiler ABI info - done
+[0.990s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.003s] -- Detecting C compile features
+[1.003s] -- Detecting C compile features - done
+[1.016s] -- Detecting CXX compiler ABI info
+[1.327s] -- Detecting CXX compiler ABI info - done
+[1.358s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.358s] -- Detecting CXX compile features
+[1.359s] -- Detecting CXX compile features - done
+[1.371s] -- Found ament_cmake: 1.3.10 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.797s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.131s] -- Found rclcpp: 16.0.10 (/opt/ros/humble/share/rclcpp/cmake)
+[2.283s] -- Found rosidl_generator_c: 3.1.5 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.307s] -- Found rosidl_adapter: 3.1.5 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.342s] -- Found rosidl_generator_cpp: 3.1.5 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.407s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.466s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.636s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.647s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.898s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.950s] -- Found FastRTPS: /opt/ros/humble/include  
+[3.036s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.081s] -- Looking for pthread.h
+[3.264s] -- Looking for pthread.h - found
+[3.267s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.455s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.455s] -- Found Threads: TRUE  
+[3.663s] -- Found rclcpp_components: 16.0.10 (/opt/ros/humble/share/rclcpp_components/cmake)
+[3.830s] -- Found ament_lint_auto: 0.12.11 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[4.024s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.025s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.025s] -- Configured cppcheck include dirs: 
+[4.025s] -- Configured cppcheck exclude dirs and/or files: 
+[4.027s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.027s] -- Configured cpplint exclude dirs and/or files: 
+[4.028s] -- Added test 'lint_cmake' to check CMake code style
+[4.034s] -- Added test 'uncrustify' to check C / C++ code style
+[4.034s] -- Configured uncrustify additional arguments: 
+[4.036s] -- Added test 'xmllint' to check XML markup files
+[4.040s] -- Configuring done
+[4.178s] -- Generating done
+[4.182s] -- Build files have been written to: /home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber
+[4.474s] Invoked command in '/home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/teety/ros2_ws/src/examples/rclcpp/topics/minimal_subscriber -DCMAKE_INSTALL_PREFIX=/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber
+[4.475s] Invoking command in '/home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber -- -j8 -l8
+[4.605s] [  4%] [32mBuilding CXX object CMakeFiles/subscriber_lambda.dir/lambda.cpp.o[0m
+[19.319s] [  8%] [32m[1mLinking CXX executable subscriber_lambda[0m
+[19.860s] [  8%] Built target subscriber_lambda
+[19.883s] [ 12%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/wait_set_subscriber.cpp.o[0m
+[26.907s] [ 20%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber.dir/rclcpp_components/node_main_wait_set_subscriber.cpp.o[0m
+[26.908s] [ 20%] [32mBuilding CXX object CMakeFiles/subscriber_content_filtering.dir/content_filtering.cpp.o[0m
+[27.970s] [ 29%] [32mBuilding CXX object CMakeFiles/subscriber_not_composable.dir/not_composable.cpp.o[0m
+[27.971s] [ 29%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_unique_network_flow_endpoints.dir/member_function_with_unique_network_flow_endpoints.cpp.o[0m
+[29.001s] [ 33%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_type_adapter.dir/member_function_with_type_adapter.cpp.o[0m
+[29.013s] [ 37%] [32mBuilding CXX object CMakeFiles/subscriber_member_function_with_topic_statistics.dir/member_function_with_topic_statistics.cpp.o[0m
+[30.074s] [ 41%] [32mBuilding CXX object CMakeFiles/subscriber_member_function.dir/member_function.cpp.o[0m
+[35.334s] [ 45%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/static_wait_set_subscriber.cpp.o[0m
+[37.842s] [ 50%] [32m[1mLinking CXX executable wait_set_subscriber[0m
+[38.169s] [ 50%] Built target wait_set_subscriber
+[44.748s] [ 54%] [32m[1mLinking CXX executable subscriber_member_function_with_unique_network_flow_endpoints[0m
+[46.218s] [ 54%] Built target subscriber_member_function_with_unique_network_flow_endpoints
+[52.597s] [ 58%] [32m[1mLinking CXX executable subscriber_not_composable[0m
+[53.051s] [ 62%] [32m[1mLinking CXX executable subscriber_content_filtering[0m
+[54.205s] [ 62%] Built target subscriber_not_composable
+[54.559s] [ 62%] Built target subscriber_content_filtering
+[55.103s] [ 66%] [32m[1mLinking CXX executable subscriber_member_function_with_topic_statistics[0m
+[55.621s] [ 66%] Built target subscriber_member_function_with_topic_statistics
+[55.870s] [ 70%] [32m[1mLinking CXX executable subscriber_member_function[0m
+[56.118s] [ 75%] [32m[1mLinking CXX executable subscriber_member_function_with_type_adapter[0m
+[56.461s] [ 75%] Built target subscriber_member_function
+[56.782s] [ 75%] Built target subscriber_member_function_with_type_adapter
+[57.576s] [ 79%] [32mBuilding CXX object CMakeFiles/wait_set_subscriber_library.dir/time_triggered_wait_set_subscriber.cpp.o[0m
+[66.731s] [ 83%] [32m[1mLinking CXX shared library libwait_set_subscriber_library.so[0m
+[67.720s] [ 83%] Built target wait_set_subscriber_library
+[67.742s] [ 87%] [32mBuilding CXX object CMakeFiles/time_triggered_wait_set_subscriber.dir/rclcpp_components/node_main_time_triggered_wait_set_subscriber.cpp.o[0m
+[70.906s] [ 91%] [32m[1mLinking CXX executable time_triggered_wait_set_subscriber[0m
+[71.032s] [ 91%] Built target time_triggered_wait_set_subscriber
+[71.052s] [ 95%] [32mBuilding CXX object CMakeFiles/static_wait_set_subscriber.dir/rclcpp_components/node_main_static_wait_set_subscriber.cpp.o[0m
+[73.974s] [100%] [32m[1mLinking CXX executable static_wait_set_subscriber[0m
+[74.100s] [100%] Built target static_wait_set_subscriber
+[74.112s] Invoked command in '/home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber -- -j8 -l8
+[74.174s] Invoking command in '/home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber
+[74.181s] -- Install configuration: ""
+[74.181s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/wait_set_subscriber
+[74.182s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/wait_set_subscriber" to ""
+[74.182s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/static_wait_set_subscriber
+[74.183s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/static_wait_set_subscriber" to ""
+[74.183s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/time_triggered_wait_set_subscriber
+[74.184s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/time_triggered_wait_set_subscriber" to ""
+[74.184s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/libwait_set_subscriber_library.so
+[74.191s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/libwait_set_subscriber_library.so" to ""
+[74.191s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_lambda
+[74.194s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_lambda" to ""
+[74.194s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function
+[74.197s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function" to ""
+[74.197s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_topic_statistics
+[74.200s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_topic_statistics" to ""
+[74.200s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_type_adapter
+[74.204s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_type_adapter" to ""
+[74.204s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_unique_network_flow_endpoints
+[74.207s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_unique_network_flow_endpoints" to ""
+[74.207s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_not_composable
+[74.210s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_not_composable" to ""
+[74.210s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_content_filtering
+[74.213s] -- Set runtime path of "/home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_content_filtering" to ""
+[74.213s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_subscriber
+[74.213s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_subscriber
+[74.214s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/ament_prefix_path.sh
+[74.214s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/ament_prefix_path.dsv
+[74.214s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/path.sh
+[74.214s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/path.dsv
+[74.214s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.bash
+[74.214s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.sh
+[74.215s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.zsh
+[74.215s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.dsv
+[74.215s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/package.dsv
+[74.215s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/packages/examples_rclcpp_minimal_subscriber
+[74.215s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/rclcpp_components/examples_rclcpp_minimal_subscriber
+[74.215s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/cmake/examples_rclcpp_minimal_subscriberConfig.cmake
+[74.216s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/cmake/examples_rclcpp_minimal_subscriberConfig-version.cmake
+[74.216s] -- Installing: /home/teety/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/package.xml
+[74.218s] Invoked command in '/home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/teety/ros2_ws/build/examples_rclcpp_minimal_subscriber
