@@ -4,6 +4,7 @@ from lecture2.dummy_module import dummy_function, dummy_var
 
 import rclpy
 import numpy as np
+import math
 
 from rclpy.node import Node
 from tf2_ros import TransformBroadcaster
@@ -99,12 +100,43 @@ class DummyNode(Node):
     #     self.eaten_client.call_async(Empty.Request())
     
     def timer_callback(self):
-        dx = self.mouse_pose[0] - self.turtle_pose[1]
-        dy = self.mouse_pose[0] - self.turtle_pose[1]
+        dx = self.mouse_pose[0] - self.turtle_pose[0]
+        dy = self.mouse_pose[1] - self.turtle_pose[1]
+        d = math.sqrt(pow(dx, 2) + pow(dy, 2))
+        mouse_degree = math.degrees(math.acos((pow(dx, 2) + pow(d, 2) - pow(dy, 2)) / (2.0 * d * dx)))
+        
+        if dy < 0:
+            mouse_degree = -abs(mouse_degree)
+        da = mouse_degree - math.degrees(self.turtle_pose[2])
+        
+        dA = math.degrees(math.atan2(math.cos(da), math.sin(da)))
+        #     da = mouse_degree - math.degrees(self.turtle_pose[2])
+        #     if dx < 0:     
+        #         da = 360 - abs(da)
+        #         print(da)
+        #         if da > 200:
+        #             da = 360 - da
+        # else:
+        #     da = mouse_degree - math.degrees(self.turtle_pose[2])
 
-        print(dx)
-        print(dy)
-        self.cmd_vel(0.0,0.0)
+        # print(dx)
+        # print(dy)
+        # print(d)
+        # print('---')
+        # print(mouse_degree)
+        # print(math.degrees(self.turtle_pose[2]))
+        # print(da)
+        # print('---') 
+        gdw = 0.05 * da
+        gd = 1.0 * d
+        
+        if abs(gdw) < 0.0001:
+            gdw = 0.0
+        if abs(gd) < 0.0001:
+            gd = 0.0
+        # print(gdw)
+        # print('---')        
+        self.cmd_vel(gd,gdw)
         # self.eat_pizza()
         #  print(self.turtle_pose)
 
