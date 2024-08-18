@@ -6,7 +6,7 @@
 /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2-0.0.0-py3.10.egg-info/SOURCES.txt
 /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2/__init__.py
 /home/teety/ros2_ws/install/lecture2/local/lib/python3.10/dist-packages/lecture2/dummy_module.py
-/home/teety/ros2_ws/install/lecture2/lib/lecture2/dummy_script.py
+/home/teety/ros2_ws/install/lecture2/lib/lecture2/Controller.py
 /home/teety/ros2_ws/install/lecture2/lib/lecture2/cpp_node_test
 /home/teety/ros2_ws/install/lecture2/share/ament_index/resource_index/package_run_dependencies/lecture2
 /home/teety/ros2_ws/install/lecture2/share/ament_index/resource_index/parent_prefix_path/lecture2
