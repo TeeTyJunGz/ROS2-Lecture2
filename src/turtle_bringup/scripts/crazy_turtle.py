@@ -7,11 +7,8 @@ import numpy as np
 import math
 
 from rclpy.node import Node
-from tf2_ros import TransformBroadcaster
-from tf_transformations import quaternion_from_euler
 
-from geometry_msgs.msg import Twist, Point, TransformStamped, PoseStamped
-from nav_msgs.msg import Odometry
+from geometry_msgs.msg import Twist
 from turtlesim.msg import Pose
 
 from turtlesim.srv import Spawn
@@ -22,17 +19,11 @@ from std_srvs.srv import Empty
 class crazy_turtle(Node):
     def __init__(self):
         super().__init__('crazy_turtle_Node')
-        
-        # self.tf_broadcaster = TransformBroadcaster(self)
-        
+                
         self.cmd_vel_pub = self.create_publisher(Twist, '/turtle2/cmd_vel', 10)
-        # self.odom_pub = self.create_publisher(Odometry, '/odom', 10)
         
         self.pose_sub = self.create_subscription(Pose, '/turtle2/pose', self.turtle_callback, 10)
         self.posePizza_sub = self.create_subscription(Pose, '/crazy_pizza', self.pizza_callback, 10)
-        
-        # self.mouse_sub = self.create_subscription(Point, '/mouse_position', self.mouse_callback, 10)
-        # self.mouseRviz_sub = self.create_subscription(PoseStamped, '/goal_pose', self.mouseRviz_callback, 10)
         
         self.turtle_client = self.create_client(Spawn, '/spawn_turtle')
         self.pizza_client = self.create_client(GivePosition, 'spawn_pizza')
@@ -43,8 +34,6 @@ class crazy_turtle(Node):
         self.pizza_list = []
         self.turtle_pose = np.array([0.0, 0.0, 0.0]) #x, y, theta
         self.pizza_pose = np.array([0.0, 0.0])
-        self.mouse_pose = np.array([0.0, 0.0]) #x, y
-        self.mouseRviz_pose = np.array([0.0, 0.0]) #x, y
         self.pizza_count = 0
         self.turtle_count = 0
 
@@ -60,7 +49,6 @@ class crazy_turtle(Node):
         self.turtle_pose[2] = msg.theta
         
     def pizza_callback(self, msg):
-        # print(msg)
         self.pizza_pose[0] = msg.x
         self.pizza_pose[1] = msg.y
         self.pizza_list.append(np.copy(self.pizza_pose))
@@ -109,11 +97,11 @@ class crazy_turtle(Node):
             flag = 1
         
         gdw = 0.2 * math.degrees(dta)
-        gd = 3.0 * d
+        gd = 4.0 * d
         
         self.cmd_vel(gd,gdw)
         
-        if abs(d) < 0.3 and flag == 1:
+        if abs(d) < 0.1 and flag == 1:
             gd = 0.0
             self.eat_pizza()
             self.pizza_list.pop(0)

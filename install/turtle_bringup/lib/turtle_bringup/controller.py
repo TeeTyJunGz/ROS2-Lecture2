@@ -7,11 +7,8 @@ import numpy as np
 import math
 
 from rclpy.node import Node
-from tf2_ros import TransformBroadcaster
-from tf_transformations import quaternion_from_euler
 
-from geometry_msgs.msg import Twist, Point, TransformStamped, PoseStamped
-from nav_msgs.msg import Odometry
+from geometry_msgs.msg import Twist, Point, PoseStamped
 from turtlesim.msg import Pose
 
 from turtlesim_plus_interfaces.srv import GivePosition
@@ -46,7 +43,6 @@ class controller(Node):
         self.cmd_vel_pub.publish(msg)
 
     def turtle_callback(self, msg):
-        # print(msg)
         self.turtle_pose[0] = msg.x
         self.turtle_pose[1] = msg.y
         self.turtle_pose[2] = msg.theta
@@ -60,8 +56,8 @@ class controller(Node):
         self.give_pizza(self.mouse_pose)
         
     def mouseRviz_callback(self, msg):
-        self.mouse_pose[0] = msg.x
-        self.mouse_pose[1] = msg.y
+        self.mouse_pose[0] = msg.pose.position.x + 5.0
+        self.mouse_pose[1] = msg.pose.position.y + 5.0
         
         self.mouse_list.append(np.copy(self.mouse_pose))
         
@@ -97,7 +93,7 @@ class controller(Node):
             flag = 1
         
         gdw = 0.2 * math.degrees(dta)
-        gd = 3.0 * d
+        gd = 4.0 * d
         
         self.cmd_vel(gd,gdw)
         
