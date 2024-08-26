@@ -67,10 +67,10 @@ class odom_publisher(Node):
         t.transform.rotation.z = q[2]
         t.transform.rotation.w = q[3]
         
-        if turtle_name is 'odom1':
-            self.odom1_pub.publish(odom_msg)
-        if turtle_name is 'odom2':
-            self.odom2_pub.publish(odom_msg)
+        # if turtle_name is 'odom1':
+        self.odom1_pub.publish(odom_msg)
+        # if turtle_name is 'odom2':
+        self.odom2_pub.publish(odom_msg)
         
         self.tf_broadcaster.sendTransform(t)
     
