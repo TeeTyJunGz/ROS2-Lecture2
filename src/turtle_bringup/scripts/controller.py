@@ -67,7 +67,6 @@ class controller(Node):
         pos_req = GivePosition.Request()
         pos_req.x = pos[0]
         pos_req.y = pos[1]
-        print(pos_req)
         self.pizza_client.call_async(pos_req)
         self.pizza_count += 1
 
